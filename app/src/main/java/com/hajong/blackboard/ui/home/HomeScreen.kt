@@ -70,7 +70,13 @@ private fun HomeScreen(
                     title = "Compression",
                 )
             )
-            repeat(22) {
+            add(
+                HomeUiStatus.HomeList(
+                    id = "particle",
+                    title = "Particle System",
+                )
+            )
+            repeat(21) {
                 add(
                     HomeUiStatus.HomeList(
                         id = "",

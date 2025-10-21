@@ -12,6 +12,7 @@ import com.hajong.blackboard.ui.empty.EmptyContainer
 import com.hajong.blackboard.doodle.animatingbrush.ui.AnimatingBrushTextContainer
 import com.hajong.blackboard.doodle.calendar.ui.CalendarContainer
 import com.hajong.blackboard.doodle.compression.ui.ImageCompressionContainer
+import com.hajong.blackboard.doodle.particle.ui.ParticleContainer
 import com.hajong.blackboard.doodle.shimmer.ui.ShimmerContainer
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -54,6 +55,7 @@ private fun DetailScreen(
             modifier = modifier,
             navController= navController
         )
+        "particle" -> ParticleContainer(modifier)
         else -> EmptyContainer()
     }
 
